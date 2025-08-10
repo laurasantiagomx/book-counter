@@ -1,0 +1,48 @@
+body {
+    background-image: url("dragon.jpg");
+    background-size: cover;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    text-align: center;
+    height: 100vh;
+}
+
+#wrapper {
+    max-width: 800px;
+    
+}
+
+h1 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    color: aliceblue;
+    text-shadow: 0px 0px 30px black;
+}
+
+h2 {
+    font-size: 50px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: aliceblue;
+    text-shadow: 0px 0px 40px purple;
+}
+
+button {
+    border: none;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: white;
+    font-weight: bold;
+    width: 200px;
+    margin-bottom: 5px;
+    border-radius: 15px;
+}
+
+#increment-btn {
+    background: darkslateblue;
+}
+
+#save-btn {
+    background: darkcyan;
+}
+
